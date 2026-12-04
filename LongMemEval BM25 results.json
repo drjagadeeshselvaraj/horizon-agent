@@ -1,0 +1,67 @@
+{
+  "dataset": "longmemeval_s_cleaned.complete.json",
+  "method": "BM25 lexical ranking over whole sessions; k1=1.5, b=0.75",
+  "scope": "evidence-session retrieval only; no answer generation, memory updates, tool use, or LLM judging",
+  "questions_total": 500,
+  "question_types_including_abstention": {
+    "single-session-user": 70,
+    "multi-session": 133,
+    "single-session-preference": 30,
+    "temporal-reasoning": 133,
+    "knowledge-update": 78,
+    "single-session-assistant": 56
+  },
+  "retrieval_evaluable": 470,
+  "abstention_or_no_evidence_excluded": 30,
+  "overall": {
+    "n": 470,
+    "recall_at_1": 0.8638,
+    "recall_at_5": 0.9681,
+    "recall_at_10": 0.9809,
+    "mrr": 0.9066
+  },
+  "by_question_type": {
+    "knowledge-update": {
+      "n": 72,
+      "recall_at_1": 0.9444,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.9688
+    },
+    "multi-session": {
+      "n": 121,
+      "recall_at_1": 0.876,
+      "recall_at_5": 0.9587,
+      "recall_at_10": 0.9835,
+      "mrr": 0.9126
+    },
+    "single-session-assistant": {
+      "n": 56,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0
+    },
+    "single-session-preference": {
+      "n": 30,
+      "recall_at_1": 0.3667,
+      "recall_at_5": 0.8667,
+      "recall_at_10": 0.8667,
+      "mrr": 0.566
+    },
+    "single-session-user": {
+      "n": 64,
+      "recall_at_1": 0.9375,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.9615
+    },
+    "temporal-reasoning": {
+      "n": 127,
+      "recall_at_1": 0.8268,
+      "recall_at_5": 0.9528,
+      "recall_at_10": 0.9764,
+      "mrr": 0.8773
+    }
+  }
+}

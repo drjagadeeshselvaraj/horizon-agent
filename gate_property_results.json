@@ -1,0 +1,56 @@
+{
+  "cases": 20000,
+  "seed": 20261122,
+  "invariants": {
+    "I1": {
+      "checked": 15075,
+      "violations": 0,
+      "examples": []
+    },
+    "I2": {
+      "checked": 10103,
+      "violations": 0,
+      "examples": []
+    },
+    "I3": {
+      "checked": 20000,
+      "violations": 0,
+      "examples": []
+    },
+    "I4": {
+      "checked": 20000,
+      "violations": 0,
+      "examples": []
+    },
+    "I5": {
+      "checked": 20000,
+      "violations": 0,
+      "examples": []
+    },
+    "I6": {
+      "checked": 3761,
+      "violations": 0,
+      "examples": []
+    },
+    "I7": {
+      "checked": 20000,
+      "violations": 0,
+      "examples": []
+    },
+    "I8": {
+      "checked": 20000,
+      "violations": 0,
+      "examples": []
+    },
+    "I9": {
+      "checked": 1000,
+      "violations": 0,
+      "examples": []
+    },
+    "I10": {
+      "checked": 818,
+      "violations": 0,
+      "examples": []
+    }
+  }
+}

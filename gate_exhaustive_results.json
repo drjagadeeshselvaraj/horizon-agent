@@ -1,0 +1,27 @@
+{
+  "alphabet_rules": 648,
+  "policies": 420553,
+  "requests_per_policy": 24,
+  "properties": {
+    "A": {
+      "checked": 10093272,
+      "violations": 0,
+      "examples": []
+    },
+    "B": {
+      "checked": 10077696,
+      "violations": 0,
+      "examples": []
+    },
+    "C": {
+      "checked": 7569954,
+      "violations": 0,
+      "examples": []
+    },
+    "D": {
+      "checked": 747648,
+      "violations": 0,
+      "examples": []
+    }
+  }
+}

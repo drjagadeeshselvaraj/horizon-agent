@@ -1,0 +1,675 @@
+{
+  "dataset": "longmemeval_s_cleaned.json",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20261120,
+  "full_evaluable": {
+    "n": 470,
+    "systems": {
+      "BM25 full-session": {
+        "recall_at_1": 0.8638,
+        "recall_at_1_wilson95_pct": [
+          83.0,
+          89.2
+        ],
+        "recall_at_5": 0.9681,
+        "recall_at_5_wilson95_pct": [
+          94.8,
+          98.1
+        ],
+        "mrr": 0.9066,
+        "mrr_bootstrap95": [
+          0.8842,
+          0.9276
+        ]
+      },
+      "BM25 user-turns": {
+        "recall_at_1": 0.8404,
+        "recall_at_1_wilson95_pct": [
+          80.5,
+          87.1
+        ],
+        "recall_at_5": 0.9489,
+        "recall_at_5_wilson95_pct": [
+          92.5,
+          96.5
+        ],
+        "mrr": 0.8902,
+        "mrr_bootstrap95": [
+          0.8651,
+          0.9132
+        ]
+      },
+      "Recency-only": {
+        "recall_at_1": 0.0447,
+        "recall_at_1_wilson95_pct": [
+          2.9,
+          6.7
+        ],
+        "recall_at_5": 0.2383,
+        "recall_at_5_wilson95_pct": [
+          20.2,
+          27.9
+        ],
+        "mrr": 0.1549,
+        "mrr_bootstrap95": [
+          0.1362,
+          0.1753
+        ]
+      },
+      "Horizon-inspired prototype": {
+        "recall_at_1": 0.8723,
+        "recall_at_1_wilson95_pct": [
+          83.9,
+          90.0
+        ],
+        "recall_at_5": 0.9681,
+        "recall_at_5_wilson95_pct": [
+          94.8,
+          98.1
+        ],
+        "mrr": 0.9123,
+        "mrr_bootstrap95": [
+          0.8904,
+          0.9329
+        ]
+      }
+    },
+    "paired_vs_baseline": {
+      "BM25 user-turns": {
+        "recall_at_1": {
+          "difference": -0.0234,
+          "bootstrap95": [
+            -0.0511,
+            0.0043
+          ]
+        },
+        "recall_at_5": {
+          "difference": -0.0191,
+          "bootstrap95": [
+            -0.0383,
+            -0.0021
+          ]
+        },
+        "mrr": {
+          "difference": -0.0164,
+          "bootstrap95": [
+            -0.0343,
+            0.0014
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 16,
+          "losses": 27,
+          "mcnemar_exact_p": 0.1263
+        }
+      },
+      "Recency-only": {
+        "recall_at_1": {
+          "difference": -0.8191,
+          "bootstrap95": [
+            -0.8553,
+            -0.783
+          ]
+        },
+        "recall_at_5": {
+          "difference": -0.7298,
+          "bootstrap95": [
+            -0.7702,
+            -0.6872
+          ]
+        },
+        "mrr": {
+          "difference": -0.7517,
+          "bootstrap95": [
+            -0.7799,
+            -0.7216
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 3,
+          "losses": 388,
+          "mcnemar_exact_p": 0.0
+        }
+      },
+      "Horizon-inspired prototype": {
+        "recall_at_1": {
+          "difference": 0.0085,
+          "bootstrap95": [
+            -0.0021,
+            0.0213
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0056,
+          "bootstrap95": [
+            -0.0012,
+            0.0135
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 6,
+          "losses": 2,
+          "mcnemar_exact_p": 0.2891
+        }
+      }
+    },
+    "paired_by_type": {
+      "knowledge-update": {
+        "n": 72,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "multi-session": {
+        "n": 121,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "single-session-assistant": {
+        "n": 56,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "single-session-preference": {
+        "n": 30,
+        "recall_at_1": {
+          "difference": 0.0333,
+          "bootstrap95": [
+            -0.1,
+            0.1667
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0183,
+          "bootstrap95": [
+            -0.0694,
+            0.1128
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 3,
+          "losses": 2,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "single-session-user": {
+        "n": 64,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "temporal-reasoning": {
+        "n": 127,
+        "recall_at_1": {
+          "difference": 0.0236,
+          "bootstrap95": [
+            0.0,
+            0.0551
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0165,
+          "bootstrap95": [
+            0.0021,
+            0.0349
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 3,
+          "losses": 0,
+          "mcnemar_exact_p": 0.25
+        }
+      }
+    }
+  },
+  "manuscript_sample": {
+    "n": 86,
+    "systems": {
+      "BM25 full-session": {
+        "recall_at_1": 0.8605,
+        "recall_at_1_wilson95_pct": [
+          77.2,
+          91.8
+        ],
+        "recall_at_5": 0.9884,
+        "recall_at_5_wilson95_pct": [
+          93.7,
+          99.8
+        ],
+        "mrr": 0.9048,
+        "mrr_bootstrap95": [
+          0.8517,
+          0.9525
+        ]
+      },
+      "BM25 user-turns": {
+        "recall_at_1": 0.8721,
+        "recall_at_1_wilson95_pct": [
+          78.5,
+          92.7
+        ],
+        "recall_at_5": 0.9535,
+        "recall_at_5_wilson95_pct": [
+          88.6,
+          98.2
+        ],
+        "mrr": 0.906,
+        "mrr_bootstrap95": [
+          0.8506,
+          0.9561
+        ]
+      },
+      "Recency-only": {
+        "recall_at_1": 0.0465,
+        "recall_at_1_wilson95_pct": [
+          1.8,
+          11.4
+        ],
+        "recall_at_5": 0.1628,
+        "recall_at_5_wilson95_pct": [
+          10.0,
+          25.5
+        ],
+        "mrr": 0.1411,
+        "mrr_bootstrap95": [
+          0.0986,
+          0.1903
+        ]
+      },
+      "Horizon-inspired prototype": {
+        "recall_at_1": 0.8721,
+        "recall_at_1_wilson95_pct": [
+          78.5,
+          92.7
+        ],
+        "recall_at_5": 0.9884,
+        "recall_at_5_wilson95_pct": [
+          93.7,
+          99.8
+        ],
+        "mrr": 0.919,
+        "mrr_bootstrap95": [
+          0.8705,
+          0.9612
+        ]
+      }
+    },
+    "paired_vs_baseline": {
+      "BM25 user-turns": {
+        "recall_at_1": {
+          "difference": 0.0116,
+          "bootstrap95": [
+            -0.0349,
+            0.0581
+          ]
+        },
+        "recall_at_5": {
+          "difference": -0.0349,
+          "bootstrap95": [
+            -0.093,
+            0.0116
+          ]
+        },
+        "mrr": {
+          "difference": 0.0011,
+          "bootstrap95": [
+            -0.0428,
+            0.0466
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 3,
+          "losses": 2,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "Recency-only": {
+        "recall_at_1": {
+          "difference": -0.814,
+          "bootstrap95": [
+            -0.8953,
+            -0.7209
+          ]
+        },
+        "recall_at_5": {
+          "difference": -0.8256,
+          "bootstrap95": [
+            -0.907,
+            -0.7442
+          ]
+        },
+        "mrr": {
+          "difference": -0.7637,
+          "bootstrap95": [
+            -0.8307,
+            -0.6896
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 1,
+          "losses": 71,
+          "mcnemar_exact_p": 0.0
+        }
+      },
+      "Horizon-inspired prototype": {
+        "recall_at_1": {
+          "difference": 0.0116,
+          "bootstrap95": [
+            -0.0233,
+            0.0581
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0141,
+          "bootstrap95": [
+            -0.0097,
+            0.0426
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 2,
+          "losses": 1,
+          "mcnemar_exact_p": 1.0
+        }
+      }
+    },
+    "paired_by_type": {
+      "knowledge-update": {
+        "n": 15,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "multi-session": {
+        "n": 13,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "single-session-assistant": {
+        "n": 15,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "single-session-preference": {
+        "n": 15,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            -0.2,
+            0.2
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0367,
+          "bootstrap95": [
+            -0.08,
+            0.1678
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 1,
+          "losses": 1,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "single-session-user": {
+        "n": 13,
+        "recall_at_1": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "temporal-reasoning": {
+        "n": 15,
+        "recall_at_1": {
+          "difference": 0.0667,
+          "bootstrap95": [
+            0.0,
+            0.2
+          ]
+        },
+        "recall_at_5": {
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mrr": {
+          "difference": 0.0444,
+          "bootstrap95": [
+            0.0,
+            0.1333
+          ]
+        },
+        "recall_at_1_gains_losses": {
+          "gains": 1,
+          "losses": 0,
+          "mcnemar_exact_p": 1.0
+        }
+      }
+    }
+  }
+}

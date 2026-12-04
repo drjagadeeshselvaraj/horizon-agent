@@ -1,0 +1,103 @@
+{
+  "split_sha256": "7b4ec1e4cb32b399c2886832ba4eb2d2e150aff0840e4708d7e196175e3d7233",
+  "n_dev": 234,
+  "n_test": 236,
+  "grid_dev_mrr": {
+    "k1=0.9,b=0.4": 0.9213,
+    "k1=0.9,b=0.6": 0.9212,
+    "k1=0.9,b=0.75": 0.919,
+    "k1=0.9,b=0.9": 0.9161,
+    "k1=0.9,b=1.0": 0.9153,
+    "k1=1.2,b=0.4": 0.9214,
+    "k1=1.2,b=0.6": 0.9192,
+    "k1=1.2,b=0.75": 0.9169,
+    "k1=1.2,b=0.9": 0.9162,
+    "k1=1.2,b=1.0": 0.9139,
+    "k1=1.5,b=0.4": 0.9176,
+    "k1=1.5,b=0.6": 0.9163,
+    "k1=1.5,b=0.75": 0.9181,
+    "k1=1.5,b=0.9": 0.9163,
+    "k1=1.5,b=1.0": 0.9174,
+    "k1=2.0,b=0.4": 0.922,
+    "k1=2.0,b=0.6": 0.9194,
+    "k1=2.0,b=0.75": 0.9207,
+    "k1=2.0,b=0.9": 0.9173,
+    "k1=2.0,b=1.0": 0.9168,
+    "k1=2.5,b=0.4": 0.9219,
+    "k1=2.5,b=0.6": 0.9239,
+    "k1=2.5,b=0.75": 0.9203,
+    "k1=2.5,b=0.9": 0.9155,
+    "k1=2.5,b=1.0": 0.9131
+  },
+  "selected_on_dev": {
+    "k1": 2.5,
+    "b": 0.6,
+    "dev_mrr": 0.9239
+  },
+  "test": {
+    "default_bm25": {
+      "n": 236,
+      "recall_at_1": 0.8475,
+      "recall_at_5": 0.9661,
+      "mrr": 0.8952
+    },
+    "selected_bm25": {
+      "n": 236,
+      "recall_at_1": 0.8432,
+      "recall_at_5": 0.9619,
+      "mrr": 0.8953
+    },
+    "type_aware_reranker_NOT_HELDOUT": {
+      "n": 236,
+      "recall_at_1": 0.8602,
+      "recall_at_5": 0.9661,
+      "mrr": 0.9061
+    }
+  },
+  "test_paired": {
+    "selected_vs_default": {
+      "recall_at_1_difference": -0.0042,
+      "recall_at_1_bootstrap95": [
+        -0.0254,
+        0.0169
+      ],
+      "mrr_difference": 0.00015,
+      "mrr_bootstrap95": [
+        -0.01225,
+        0.01223
+      ],
+      "gains": 3,
+      "losses": 4,
+      "mcnemar_exact_p": 1.0
+    },
+    "reranker_vs_default_NOT_HELDOUT": {
+      "recall_at_1_difference": 0.0127,
+      "recall_at_1_bootstrap95": [
+        -0.0042,
+        0.0339
+      ],
+      "mrr_difference": 0.01094,
+      "mrr_bootstrap95": [
+        0.0,
+        0.02351
+      ],
+      "gains": 4,
+      "losses": 1,
+      "mcnemar_exact_p": 0.375
+    }
+  },
+  "dev_reference": {
+    "default_bm25": {
+      "n": 234,
+      "recall_at_1": 0.8803,
+      "recall_at_5": 0.9701,
+      "mrr": 0.9181
+    },
+    "reranker_NOT_HELDOUT": {
+      "n": 234,
+      "recall_at_1": 0.8846,
+      "recall_at_5": 0.9701,
+      "mrr": 0.9184
+    }
+  }
+}

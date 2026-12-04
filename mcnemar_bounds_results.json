@@ -1,0 +1,40 @@
+{
+  "method": "exact two-sided McNemar over all (gains, losses) consistent with the aggregates",
+  "rows": [
+    {
+      "scope": "overall",
+      "n": 470,
+      "net_gain_recall_at_1": 4,
+      "max_questions_changed": 18,
+      "p_min": 0.125,
+      "p_max": 0.4807,
+      "splits_considered": 8
+    },
+    {
+      "scope": "single-session-preference",
+      "n": 30,
+      "net_gain_recall_at_1": 1,
+      "max_questions_changed": 11,
+      "p_min": 1.0,
+      "p_max": 1.0,
+      "splits_considered": 6
+    },
+    {
+      "scope": "temporal-reasoning",
+      "n": 127,
+      "net_gain_recall_at_1": 3,
+      "max_questions_changed": 7,
+      "p_min": 0.25,
+      "p_max": 0.4531,
+      "splits_considered": 3
+    }
+  ],
+  "gains_needed_for_p_below_0.05_by_losses": {
+    "0": 6,
+    "1": 8,
+    "2": 10,
+    "3": 12,
+    "4": 13,
+    "5": 15
+  }
+}
